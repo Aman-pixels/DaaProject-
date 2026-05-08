@@ -1,0 +1,9 @@
+A:\DAA project\src\Main.java
+A:\DAA project\src\algorithms\AdaptiveHuffman.java
+A:\DAA project\src\algorithms\CompressionAlgorithm.java
+A:\DAA project\src\algorithms\GroupedHuffman.java
+A:\DAA project\src\algorithms\RLEHuffman.java
+A:\DAA project\src\algorithms\StandardHuffman.java
+A:\DAA project\src\models\Node.java
+A:\DAA project\src\ui\MainFrame.java
+A:\DAA project\src\utils\FileHandler.java

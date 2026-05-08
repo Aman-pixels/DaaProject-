@@ -1,0 +1,4 @@
+This is a sample text file to demonstrate compression.
+AAAAAAAAAABBBBBBBBCCCCCCCC
+It contains repetitions to showcase RLE effectively.
+Let's see how well it works!
